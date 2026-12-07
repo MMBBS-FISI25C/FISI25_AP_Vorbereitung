@@ -51,7 +51,7 @@ Datenmodellierung, Datenbankgrundlagen, SQL, OOP und Python-Programmierung.
 
 > Ordner: [`Lernfeld 8 - Daten systemübergreifend bereitstellen/`](Lernfeld%208%20-%20Daten%20system%C3%BCbergreifend%20bereitstellen/README.md)
 
-Relationale Datenbanken: Übungen zur Normalisierung (1NF bis 3NF) mit steigender Schwierigkeit, Lösungen und Lernpfad.
+Relationale Datenbanken: Übungen zu Kardinalitäten in ER-Modellen und zur Normalisierung (1NF bis 3NF) mit steigender Schwierigkeit, Lösungen und Lernpfad.
 
 ---
 
