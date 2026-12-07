@@ -8,6 +8,7 @@ Lernmaterialien zur Abschlussprüfungsvorbereitung für Fachinformatiker Systemi
 - [Lernfeld 3 – Clients in Netzwerke einbinden](#lernfeld-3--clients-in-netzwerke-einbinden)
 - [Lernfeld 4 – Schutzbedarfsanalyse im eigenen Arbeitsbereich durchführen](#lernfeld-4--schutzbedarfsanalyse-im-eigenen-arbeitsbereich-durchführen)
 - [Lernfeld 5 – Software zur Verwaltung von Daten anpassen](#lernfeld-5--software-zur-verwaltung-von-daten-anpassen)
+- [Lernfeld 8 – Daten systemübergreifend bereitstellen](#lernfeld-8--daten-systemübergreifend-bereitstellen)
 - [Aktuelle Lerninhalte](#aktuelle-lerninhalte)
 - [Quellen](#quellen)
 - [Lehrplan-Manifeste](#lehrplan-manifeste)
@@ -43,6 +44,14 @@ Informationssicherheit, Schutzziele, rechtliche Grundlagen und Schutzbedarfsanal
 > Ordner: [`Lernfeld 5 Software zur Verwaltung von Daten anpassen/`](Lernfeld%205%20Software%20zur%20Verwaltung%20von%20Daten%20anpassen/README.md)
 
 Datenmodellierung, Datenbankgrundlagen, SQL, OOP und Python-Programmierung.
+
+---
+
+## Lernfeld 8 – Daten systemübergreifend bereitstellen
+
+> Ordner: [`Lernfeld 8 - Daten systemübergreifend bereitstellen/`](Lernfeld%208%20-%20Daten%20system%C3%BCbergreifend%20bereitstellen/README.md)
+
+Relationale Datenbanken: Übungen zur Normalisierung (1NF bis 3NF) mit steigender Schwierigkeit, Lösungen und Lernpfad.
 
 ---
 
